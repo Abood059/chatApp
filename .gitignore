@@ -1,0 +1,238 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript v1 declaration files
+typings/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Database files
+*.db
+*.sqlite
+
+# Test reports
+test-results/
+coverage/
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Monitoring and logs
+monitoring/grafana/data/
+monitoring/prometheus/data/
+
+# Backup directories
+backups/
+*.backup
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.csr
+
+# Configuration files with secrets
+config/secrets.json
+config/production.json
+
+# Local development
+.local/
+dev/
+
+# IDE specific files
+*.sublime-project
+*.sublime-workspace
+
+# Package manager lock files (keep package-lock.json but ignore others)
+yarn.lock
+pnpm-lock.yaml
+
+# Runtime and process files
+*.pid
+*.seed
+*.pid.lock
+
+# Generated documentation
+docs/build/
+
+# Performance monitoring
+*.prof
+*.cpuprofile
+
+# Large binary files
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary test files
+test-temp/
+temp-test/
+
+# Redis dump files
+dump.rdb
+appendonly.aof
+
+# MongoDB data
+data/db/
+
+# Application specific
+uploads/
+user-content/
+public/uploads/
+
+# Monitoring data
+monitoring/grafana/data/
+monitoring/prometheus/data/
+
+# Test outputs
+test-results/
+coverage/
+*.lcov
+
+# Local configuration overrides
+config/local.json
+config/development.local.json
+config/production.local.json
+
+# Security files
+*.p12
+*.jks
+*.keystore
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Build tools
+.nyc_output/
+.rpt2_cache/
+
+# Local development overrides
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

@@ -1,0 +1,349 @@
+{
+  "passed": 25,
+  "failed": 11,
+  "errors": [
+    {
+      "endpoint": "/api/auth/login",
+      "method": "POST",
+      "status": 401,
+      "error": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/auth/register",
+      "method": "POST",
+      "status": 400,
+      "error": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/superadmin/stats",
+      "method": "GET",
+      "status": 401,
+      "error": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/superadmin/tenants",
+      "method": "GET",
+      "status": 401,
+      "error": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/auth/profile",
+      "method": "GET",
+      "status": 401,
+      "error": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "status": 400,
+      "error": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/auth/register",
+      "method": "POST",
+      "status": 400,
+      "error": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "status": 400,
+      "error": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "status": 400,
+      "error": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "status": 400,
+      "error": "Unexpected status 400"
+    }
+  ],
+  "details": [
+    {
+      "endpoint": "/api/health",
+      "method": "GET",
+      "description": "Health check endpoint",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/metrics",
+      "method": "GET",
+      "description": "Metrics endpoint",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "Tenant creation",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/tenants",
+      "method": "GET",
+      "description": "Get all tenants",
+      "status": 401,
+      "passed": true,
+      "note": "Correctly rejected unauthenticated request"
+    },
+    {
+      "endpoint": "/api/tenants/6a01e36f8e95d5e2bf2be8db",
+      "method": "GET",
+      "description": "Get tenant by ID",
+      "status": 401,
+      "passed": true,
+      "note": "Correctly rejected unauthenticated request"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "Create tenant for auth tests",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/auth/register",
+      "method": "POST",
+      "description": "User registration",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "method": "POST",
+      "description": "User login",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/auth/profile",
+      "method": "GET",
+      "description": "Get user profile",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "method": "POST",
+      "description": "Invalid login (should fail)",
+      "status": 401,
+      "passed": false,
+      "note": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/auth/register",
+      "method": "POST",
+      "description": "Invalid registration (should fail)",
+      "status": 400,
+      "passed": false,
+      "note": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "Create test tenant",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/auth/register",
+      "method": "POST",
+      "description": "Register test user",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/chat/rooms",
+      "method": "GET",
+      "description": "Get rooms",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/chat/rooms/public",
+      "method": "GET",
+      "description": "Get public rooms",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/chat/rooms",
+      "method": "POST",
+      "description": "Create room",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/chat/rooms/6a01e3718e95d5e2bf2be8f1",
+      "method": "GET",
+      "description": "Get room by ID",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/chat/rooms/6a01e3718e95d5e2bf2be8f1/join",
+      "method": "POST",
+      "description": "Join room",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/chat/rooms/6a01e3718e95d5e2bf2be8f1/leave",
+      "method": "POST",
+      "description": "Leave room",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/chat/rooms/6a01e3718e95d5e2bf2be8f1/messages",
+      "method": "GET",
+      "description": "Get messages",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/chat/rooms/6a01e3718e95d5e2bf2be8f1/messages",
+      "method": "POST",
+      "description": "Send message",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/chat/rooms/search?q=test",
+      "method": "GET",
+      "description": "Search rooms",
+      "status": 200,
+      "passed": true,
+      "note": "Status 200"
+    },
+    {
+      "endpoint": "/api/superadmin/stats",
+      "method": "GET",
+      "description": "Super admin stats (without auth)",
+      "status": 401,
+      "passed": false,
+      "note": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/superadmin/tenants",
+      "method": "GET",
+      "description": "Super admin tenants (without auth)",
+      "status": 401,
+      "passed": false,
+      "note": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "Create test tenant",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/auth/register",
+      "method": "POST",
+      "description": "Register test user",
+      "status": 201,
+      "passed": true,
+      "note": "Status 201"
+    },
+    {
+      "endpoint": "/api/superadmin/stats",
+      "method": "GET",
+      "description": "Super admin stats (regular user)",
+      "status": 403,
+      "passed": true,
+      "note": "Correctly rejected non-superadmin access"
+    },
+    "⚠️ Rate limiting not triggered",
+    {
+      "endpoint": "/api/health",
+      "method": "OPTIONS",
+      "description": "CORS preflight",
+      "status": 204,
+      "passed": true,
+      "note": "Status 204"
+    },
+    {
+      "endpoint": "/api/auth/profile",
+      "method": "GET",
+      "description": "Protected route without auth",
+      "status": 401,
+      "passed": false,
+      "note": "Unexpected status 401"
+    },
+    {
+      "endpoint": "/api/nonexistent",
+      "method": "GET",
+      "description": "404 error handling",
+      "status": 404,
+      "passed": true,
+      "note": "Correctly handled 404"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "Malformed JSON handling",
+      "status": 400,
+      "passed": false,
+      "note": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/auth/register",
+      "method": "POST",
+      "description": "Validation error handling",
+      "status": 400,
+      "passed": false,
+      "note": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "Very long tenant name",
+      "status": 400,
+      "passed": false,
+      "note": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "XSS attempt",
+      "status": 400,
+      "passed": false,
+      "note": "Unexpected status 400"
+    },
+    {
+      "endpoint": "/api/tenants/register",
+      "method": "POST",
+      "description": "SQL injection attempt",
+      "status": 400,
+      "passed": false,
+      "note": "Unexpected status 400"
+    }
+  ]
+}
